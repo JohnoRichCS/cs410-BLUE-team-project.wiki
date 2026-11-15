@@ -1,36 +1,75 @@
+
 **Authors:** Anthony Oliphant Jr, Shaavon Farrow, Johnovon Richards, Colby Scroggins, Patrick Cunanan, Mohumed Shemson
 
 # Welcome to FAÍCT
 
-FAÍCT (the **F**act **AI** **C**hecking **T**ool) is a web application that helps a user quickly check whether a claim they've encountered online actually holds up.
+FAÍCT (the **F**act **AI** **C**hecking **T**ool) is an evidence based web application designed to help undergraduate students evaluate questionable information using relevant and authoritative evidence.
 
-## The problem
+## The Problem
 
-Misinformation spreads rapidly across social media, news sites, and online communities, and the rise of AI-generated content has made that worse. Most users don't have the time to manually search for sources and cross-reference a claim themselves, so they either trust things they shouldn't or give up on checking at all. Existing fact-checking tools tend to be limited to a single platform, focused only on viral content, or restricted to plain text.
+Students frequently encounter information through social media, online research, generative AI tools, news sources, and conversations with others. Determining whether this information is accurate, reliable, or applicable to their individual circumstances can require significant time and effort.
 
-## What FAÍCT does
+For example, students may encounter conflicting information about financial aid, university policies, or academic claims they intend to use in coursework.
+
+Although existing search engines and AI tools provide access to information, students may still need to identify authoritative sources, determine which conditions apply to their situation, and evaluate whether the available evidence actually supports a claim.
+
+FAÍCT assists with this process by organizing evidence, identifying missing context, and providing transparent verification results.
+
+## What FAÍCT Does
 
 A user submits a claim as text. FAÍCT then:
 
-1. **Classifies** the claim by topic and type, and flags whether it depends on a condition or qualifier.
-2. **Retrieves evidence** from Google's Fact Check Tools API, falling back to a filtered web search when no fact-check review exists.
-3. **Ranks and scores** that evidence — prioritizing topic-appropriate trusted sources and filtering out anything too weakly related to the claim.
-4. **Analyzes** the claim against the retained evidence with an AI model and produces a verdict.
-5. **Displays and saves** the result — claim, topic, verdict, confidence, explanation, and cited evidence — so it can be reopened later.
+1. **Classifies** the claim by topic and type.
 
-The user gets back one of three verdicts: **Supported**, **Contradicted**, or **Unable to verify** — always paired with a plain-language explanation and links to the actual sources behind it.
+2. **Identifies conditions and missing context** that may affect the interpretation or verification of the claim.
 
-## What FAÍCT does not do
+3. **Retrieves evidence** from Google's Fact Check Tools API, using Brave Search as a fallback when usable fact check evidence is unavailable.
 
-FAÍCT does not generate, publish, or edit content; it does not moderate or alter third-party platforms; and it does not act on a user's behalf beyond returning a credibility assessment. It is a decision-support tool, not a replacement for human judgment.
+4. **Filters, ranks, and scores evidence** using trusted source rules, topic specific source priorities, and relevance scores.
 
-## Where to go next
+5. **Analyzes** the claim against the retained evidence using an AI model and produces a credibility verdict.
 
-See the **[Table of Contents](Table-of-Contents)** for the full page list, or jump straight to:
+6. **Displays and saves** the verification result, including the submitted claim, topic, verdict, confidence score, explanation, and associated evidence, so the user can review it later.
 
-- **[Submitting a Claim](Submitting-a-Claim)** — how to check a claim
-- **[Understanding Your Results](Understanding-Your-Results)** — how to read what FAÍCT gives back
-- **[Viewing Your History](Viewing-Your-History)** and **[Viewing a Saved Verification](Viewing-a-Saved-Verification)** — reopening past results
-- **[Troubleshooting](Troubleshooting)** — what to do when something looks off
-- **[Glossary & Definitions](Glossary-and-Definitions)**
-- **[References](References)**
+FAÍCT returns one of three credibility verdicts:
+
+- **Supported:** The available evidence supports the submitted claim.
+- **Contradicted:** The available evidence contradicts the submitted claim.
+- **Unable to verify:** The available evidence is insufficient to establish a conclusion.
+
+Each result includes a plain language explanation and links to the retained evidence when available.
+
+## Example Student Use Case
+
+An undergraduate student receiving financial aid is considering withdrawing from a course but has heard that dropping a class will automatically cause them to lose all of their financial aid.
+
+The student can submit this claim to FAÍCT to:
+
+- Evaluate the general claim against authoritative evidence.
+- Identify relevant conditions and missing information.
+- Review applicable university and federal sources.
+- Understand which factors may affect their individual circumstances.
+- Save the verification and supporting evidence for later review.
+
+FAÍCT helps the student investigate the claim and prepare for an informed decision. It does not independently determine the student's final financial aid eligibility.
+
+## What FAÍCT Does Not Do
+
+FAÍCT does not publish or modify user content, moderate third party platforms, or take actions on a user's behalf.
+
+FAÍCT does not guarantee that every verification result is correct. Its AI analysis depends on the quality, relevance, and availability of the retrieved evidence.
+
+FAÍCT is a verification and decision support tool, not a replacement for human judgment, independent research, or official institutional guidance.
+
+## Where to Go Next
+
+See the **[Table of Contents](Table-of-Contents)** for the complete user manual, or visit one of the following pages:
+
+- **[Submitting a Claim](Submitting-a-Claim):** Learn how to submit a claim for verification.
+- **[Understanding Your Results](Understanding-Your-Results):** Learn how to interpret verdicts, confidence scores, and explanations.
+- **[Reviewing Supporting Evidence](Reviewing-Supporting-Evidence):** Understand how evidence is retrieved, filtered, ranked, and scored.
+- **[Viewing Your History](Viewing-Your-History):** Access previous verification results.
+- **[Viewing a Saved Verification](Viewing-a-Saved-Verification):** Review a previously saved claim and its associated evidence.
+- **[Troubleshooting](Troubleshooting):** Find information about common issues and error messages.
+- **[Glossary & Definitions](Glossary-and-Definitions):** Review terminology used throughout FAÍCT.
+- **[References](References):** Explore the sources and resources supporting our project.
