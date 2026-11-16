@@ -3,7 +3,7 @@
 # Table of Contents
 
 ## Overview
-- [Home](Home) — what FAÍCT is and what it does
+- [Home](Home)
 - [Glossary & Definitions](Glossary-and-Definitions)
 - [References](References)
 
