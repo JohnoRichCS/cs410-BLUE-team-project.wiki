@@ -57,9 +57,9 @@ FAÍCT helps the student investigate the claim and prepare for an informed decis
 
 FAÍCT does not publish or modify user content, moderate third party platforms, or take actions on a user's behalf.
 
-FAÍCT does not guarantee that every verification result is correct. Its AI analysis depends on the quality, relevance, and availability of the retrieved evidence.
+FAÍCT does not guarantee that every verification result is correct. The system's AI analysis depends on the quality, relevance, and availability of the retrieved evidence.
 
-FAÍCT is a verification and decision support tool, not a replacement for human judgment, independent research, or official institutional guidance.
+FAÍCT is a content verification tool designed to help users make informed decisions and is not intended to be a replacement for human judgment, independent research, or official institutional guidance.
 
 ## Where to Go Next
 
