@@ -38,7 +38,7 @@ A plain-language explanation of the verdict. For a Supported or Contradicted res
 
 Every evidence item FAÍCT retained for this claim — up to 5 — with its title, publisher, and a short excerpt. Sources from the topic's priority list (e.g., studentaid.gov for financial-aid claims) are shown first, then the rest in order of relevance.
 
-## Was this analysis accurate?
+## User Feedback
 
 Feedback buttons for flagging whether the result looked right. (Feedback is not yet connected to a backend — see [Troubleshooting](Troubleshooting).)
 
