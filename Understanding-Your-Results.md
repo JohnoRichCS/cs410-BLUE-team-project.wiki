@@ -18,13 +18,15 @@ The exact text you submitted, displayed back to you for reference and confirmati
 
 ## Credibility Verdict
 
-One of three outcomes:
+The system assigns one of three verdicts to each analyzed claim:
 
 | Verdict | Meaning |
 |---|---|
 | **Supported** | The retained evidence supports the claim. |
 | **Contradicted** | The retained evidence contradicts the claim, or shows it is misleading. |
 | **Unable to verify** | Not enough relevant evidence to make a definitive call. |
+
+## Confidence Score
 
 Next to the verdict badge, a **confidence score** (0–100%) reflects how certain FAÍCT is in that verdict, given the evidence — not how likely the claim itself is to be true.
 
