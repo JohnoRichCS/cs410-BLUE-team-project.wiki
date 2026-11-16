@@ -2,19 +2,19 @@
 
 # Understanding Your Results
 
-After you submit a claim (see [Submitting a Claim](Submitting-a-Claim)), the results page shows the following, top to bottom.
+Upon submitting a claim (see [Submitting a Claim](Submitting-a-Claim)), the results page displays the following, presented from top to bottom.
 
 ## Claim Analyzed
 
-The exact text you submitted, shown back to you for confirmation.
+The exact text you submitted, displayed back to you for reference and confirmation.
 
 ## Claim Classification
 
-- **Category** — the topic FAÍCT assigned to the claim (for example, Health, Finance, or Education). This category also determines which sources are prioritized when ranking evidence.
+- **Category** — the topic assigned to the claim by FAÍCT (for example, Health, Finance, or Education). This category also determines which sources are prioritized when ranking evidence.
 - **Claim Type** — Factual, Statistical, Causal, Comparative, Predictive, Conditional, Opinion, or Other.
-- **Conditional Claim** badge — shown only if the claim depends on a condition or qualifier.
-- **Detected conditions** — if the claim is conditional, each identified condition is listed.
-- **Additional Context to Verify** — any important missing context the classifier identified, if applicable.
+- **Conditional Claim** badge — shown only if the claim is dependent upon a condition or qualifier.
+- **Detected conditions** — lists each identified condition if the claim is deemed conditional.
+- **Additional Context to Verify** — additional information to contextualize the results, if applicable.
 
 ## Credibility Verdict
 
@@ -24,9 +24,9 @@ One of three outcomes:
 |---|---|
 | **Supported** | The retained evidence supports the claim. |
 | **Contradicted** | The retained evidence contradicts the claim, or shows it is misleading. |
-| **Unable to verify** | There wasn't enough relevant evidence to make a call. |
+| **Unable to verify** | Not enough relevant evidence to make a definitive call. |
 
-Next to the verdict badge, a **confidence score** (0–100%) reflects how confident FAÍCT is in that verdict given the evidence — not how likely the claim itself is to be true.
+Next to the verdict badge, a **confidence score** (0–100%) reflects how certain FAÍCT is in that verdict, given the evidence — not how likely the claim itself is to be true.
 
 ## Verdict Explanation
 
