@@ -16,7 +16,7 @@
 
   > Enter a claim between 10 and 500 characters.
 
-  Fix the length and submit again.
+  Alter the length of your claim and submit again.
 
 ## What happens after you click Analyze Claim
 
