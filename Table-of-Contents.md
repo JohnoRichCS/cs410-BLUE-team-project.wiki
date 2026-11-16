@@ -1,3 +1,4 @@
+
 **Authors:** Anthony Oliphant Jr, Shaavon Farrow, Johnovon Richards, Colby Scroggins, Patrick Cunanan, Mohumed Shemson
 
 # Table of Contents
@@ -10,6 +11,7 @@
 ## Using FAÍCT
 - [Submitting a Claim](Submitting-a-Claim) - Learn how to submit a claim for verification
 - [Understanding Your Results](Understanding-Your-Results) - Learn how to interpret verdicts, confidence scores, and explanations
+- [Reviewing Supporting Evidence](Reviewing-Supporting-Evidence) - Understand how evidence is retrieved, filtered, ranked, and scored
 - [Viewing Your History](Viewing-Your-History) - Access previous verification results
 - [Viewing a Saved Verification](Viewing-a-Saved-Verification) - Review a previously saved claim and its associated evidence
 - [Troubleshooting](Troubleshooting) - Find information about common issues and error messages
