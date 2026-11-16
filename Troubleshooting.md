@@ -24,4 +24,4 @@ Correct — these are intentional placeholders. See [Account and API Documentati
 
 ## My feedback (Yes/No) on a result doesn't seem to do anything
 
-Feedback collection is UI-only in the current prototype; it is not yet wired to a backend.
+User feedback collection in the current build serves as a visual placeholder; it is not yet wired to a backend implementation.
