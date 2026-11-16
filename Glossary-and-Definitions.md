@@ -2,7 +2,7 @@
 
 # Glossary & Definitions
 
-This list has been maintained by the team across CS 410 and CS 411W, and is updated here to reflect terms introduced by the finished prototype.
+This project glossary has been maintained by the team across CS 410 and CS 411W, and is updated to reflect terms and acronyms introduced through the finished prototype.
 
 **AI** – Artificial Intelligence.
 
