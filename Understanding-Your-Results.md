@@ -1,3 +1,4 @@
+
 **Authors:** Anthony Oliphant Jr, Shaavon Farrow, Johnovon Richards, Colby Scroggins, Patrick Cunanan, Mohumed Shemson
 
 # Understanding Your Results
@@ -10,11 +11,11 @@ The exact text you submitted, displayed back to you for reference and confirmati
 
 ## Claim Classification
 
-- **Category** — the topic assigned to the claim by FAÍCT (for example, Health, Finance, or Education). This category also determines which sources are prioritized when ranking evidence.
-- **Claim Type** — Factual, Statistical, Causal, Comparative, Predictive, Conditional, Opinion, or Other.
-- **Conditional Claim** badge — shown only if the claim is dependent upon a condition or qualifier.
-- **Detected conditions** — lists each identified condition if the claim is deemed conditional.
-- **Additional Context to Verify** — additional information to contextualize the results, if applicable.
+- **Category** - The topic assigned to the claim by FAÍCT (for example, Health, Finance, or Education). This category also determines which sources are prioritized when ranking evidence.
+- **Claim Type** - Factual, Statistical, Causal, Comparative, Predictive, Conditional, Opinion, or Other.
+- **Conditional Claim** badge - Shown only if the claim is dependent upon a condition or qualifier.
+- **Detected Conditions** - Lists each identified condition if the claim is deemed conditional.
+- **Additional Context to Verify** - Additional information needed to contextualize the results, if applicable.
 
 ## Credibility Verdict
 
@@ -24,22 +25,42 @@ The system assigns one of three verdicts to each analyzed claim:
 |---|---|
 | **Supported** | The retained evidence supports the claim. |
 | **Contradicted** | The retained evidence contradicts the claim, or shows it is misleading. |
-| **Unable to verify** | Not enough relevant evidence to make a definitive call. |
+| **Unable to verify** | The available evidence is insufficient to establish a definitive conclusion. |
 
 ## Confidence Score
 
-Next to the verdict badge, a **confidence score** (0–100%) reflects how certain FAÍCT is in that verdict, given the evidence — not how likely the claim itself is to be true.
+Next to the verdict badge, a **confidence score** (0–100%) reflects FAÍCT's estimated confidence in its verdict based on the available evidence.
+
+This score does not represent a statistically validated probability that the verdict is correct or that the claim itself is true.
+
+Confidence and evidence relevance are different measurements. A source may be highly relevant to a claim while contradicting it or providing insufficient information to establish a conclusion.
 
 ## Verdict Explanation
 
-A plain-language explanation of the verdict. For a Supported or Contradicted result, this is followed by a link to the primary evidence cited. For an Unable to verify result, the explanation always reads: *"Not enough relevant evidence was found."*
+A plain language explanation of the verdict. For a Supported or Contradicted result, the explanation describes the conclusion based on the retained evidence and identifies relevant supporting sources.
+
+For an Unable to verify result, FAÍCT explains why the available evidence is insufficient to establish a conclusion.
+
+If no relevant evidence is found, the system displays:
+
+> Not enough relevant evidence was found.
+
+If all configured evidence retrieval services fail, the system displays:
+
+> Evidence sources are temporarily unavailable.
+
+An Unable to verify result does not establish that a claim is false. It indicates that FAÍCT could not establish a conclusion based on the available evidence.
 
 ## Supporting Evidence & Trusted Sources
 
-Every evidence item FAÍCT retained for this claim — up to 5 — with its title, publisher, and a short excerpt. Sources from the topic's priority list (e.g., studentaid.gov for financial-aid claims) are shown first, then the rest in order of relevance.
+Every evidence item FAÍCT retained for this claim, up to five, is displayed with its title, publisher, and a short excerpt.
+
+Sources from the topic's priority list (for example, studentaid.gov and odu.edu for financial aid claims) are shown first when retrieved and retained. Evidence is ordered by relevance within each source priority group.
+
+For additional information about how FAÍCT retrieves, filters, ranks, and scores evidence, see [Reviewing Supporting Evidence](Reviewing-Supporting-Evidence).
 
 ## User Feedback
 
-Feedback buttons for flagging whether the result looked right. (Feedback is not yet connected to a backend — see [Troubleshooting](Troubleshooting).)
+Feedback buttons for flagging whether the result looked right. Feedback is not yet connected to a backend. See [Troubleshooting](Troubleshooting) for additional information.
 
-Every result shown here is automatically saved — see [Viewing Your History](Viewing-Your-History) to find it again later.
+Every completed verification result is automatically saved. See [Viewing Your History](Viewing-Your-History) to find it again later.
