@@ -4,6 +4,9 @@
 
 Open this page by clicking any entry in [Viewing Your History](Viewing-Your-History).
 
+<img width="1060" height="378" alt="image" src="https://github.com/user-attachments/assets/be0949be-4dec-40cc-b7de-a0975de1249b" />
+
+
 ## What's shown
 
 The full record exactly as it was saved, without re-running the analysis:
