@@ -5,6 +5,9 @@
 
 Upon submitting a claim (see [Submitting a Claim](Submitting-a-Claim)), the results page displays the following, presented from top to bottom.
 
+<img width="1033" height="894" alt="image" src="https://github.com/user-attachments/assets/4b5aeb1c-4e5f-4be3-a7b5-6314c24f8700" />
+
+
 ## Claim Analyzed
 
 The exact text you submitted, displayed back to you for reference and confirmation.
@@ -34,6 +37,7 @@ Next to the verdict badge, a **confidence score** (0–100%) reflects FAÍCT's e
 This score does not represent a statistically validated probability that the verdict is correct or that the claim itself is true.
 
 Confidence and evidence relevance are different measurements. A source may be highly relevant to a claim while contradicting it or providing insufficient information to establish a conclusion.
+
 
 ## Verdict Explanation
 
