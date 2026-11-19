@@ -14,6 +14,7 @@
 - [Reviewing Supporting Evidence](Reviewing-Supporting-Evidence) - Understand how evidence is retrieved, filtered, ranked, and scored
 - [Viewing Your History](Viewing-Your-History) - Access previous verification results
 - [Viewing a Saved Verification](Viewing-a-Saved-Verification) - Review a previously saved claim and its associated evidence
+- [Using Your Action Plan](Using-Your-Action-Plan) - Learn how to complete and save recommended next steps
 - [Troubleshooting](Troubleshooting) - Find information about common issues and error messages
 
 ## Planned / Not Yet Available
