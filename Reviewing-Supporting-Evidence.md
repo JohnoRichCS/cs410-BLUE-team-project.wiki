@@ -16,6 +16,9 @@ The supporting evidence section allows users to review the sources associated wi
 5. Locate the **Supporting Evidence & Trusted Sources** section.
 6. Select a source link to review the original information.
 
+<img width="803" height="487" alt="image" src="https://github.com/user-attachments/assets/bcbbcdbc-defe-4a7a-a517-8e0c0ec5c178" />
+
+
 See [Submitting a Claim](Submitting-a-Claim) for additional instructions.
 
 ## How Evidence Is Retrieved
