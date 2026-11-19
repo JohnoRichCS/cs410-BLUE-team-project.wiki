@@ -9,6 +9,10 @@
 3. Type or paste the claim you want checked into the text box. This can be a plain statement, article text, or a copied social media post.
 4. Click **Analyze Claim**.
 
+
+<img width="1150" height="546" alt="image" src="https://github.com/user-attachments/assets/d22b13b2-01fa-4738-89eb-2c31711e03ca" />
+
+
 ## Input rules
 
 - A claim must be **between 10 and 500 characters** after leading/trailing spaces are removed.
