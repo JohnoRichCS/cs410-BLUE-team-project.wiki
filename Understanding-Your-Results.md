@@ -5,8 +5,7 @@
 
 Upon submitting a claim (see [Submitting a Claim](Submitting-a-Claim)), the results page displays the following, presented from top to bottom.
 
-<img width="1033" height="894" alt="image" src="https://github.com/user-attachments/assets/4b5aeb1c-4e5f-4be3-a7b5-6314c24f8700" />
-
+<img width="811" height="816" alt="image" src="https://github.com/user-attachments/assets/5923eb4e-3cde-43d3-9694-4fb5c9e727d6" />
 
 ## Claim Analyzed
 
