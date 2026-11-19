@@ -4,6 +4,9 @@
 
 Click **History** in the top navigation bar from any page.
 
+<img width="1058" height="51" alt="image" src="https://github.com/user-attachments/assets/cd4b6acb-27ca-431a-b96c-f07e13fe7e66" />
+
+
 ## What you'll see
 
 Every claim you've previously submitted, newest first, as a list of cards. Each card shows:
