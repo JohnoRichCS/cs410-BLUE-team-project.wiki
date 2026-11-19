@@ -11,6 +11,7 @@
 - [Reviewing Supporting Evidence](Reviewing-Supporting-Evidence)
 - [Viewing Your History](Viewing-Your-History)
 - [Viewing a Saved Verification](Viewing-a-Saved-Verification)
+- [Using Your Action Plan](Using-Your-Action-Plan)
 - [Troubleshooting](Troubleshooting)
 
 **Planned**
